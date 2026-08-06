@@ -2,7 +2,7 @@
 
 ## Project overview
 
-This repository contains a Remotion project for a five-second vertical kinetic typography video. The composition uses React and TypeScript and is intended for 9:16 social-video output.
+This repository contains a Remotion project for a 26.6-second vertical kinetic typography video. The composition uses React and TypeScript and is intended for 9:16 social-video output.
 
 ## Project structure
 
@@ -17,10 +17,17 @@ This repository contains a Remotion project for a five-second vertical kinetic t
 - Composition ID: `KineticText`
 - Resolution: 1080 × 1920 (9:16)
 - Frame rate: 30 fps
-- Duration: 150 frames (5 seconds)
+- Duration: 798 frames (26.6 seconds)
 - Background: white (`#ffffff`)
 - Normal text: navy (`#1a1a2e`)
 - Accent text: blue (`#378ADD`), larger and heavier
+
+## Scene timeline
+
+- Frames 0–90: `TIME` / `NAHI HAI?`
+- Frames 91–240: `NAPKIN.AI`
+- Frames 241–660: `1 GHANTA` / `2 MINUTE`
+- Frames 661–797: `FOLLOW` / `for more` (frame 798 is the end-exclusive composition boundary)
 
 ## Commands
 
