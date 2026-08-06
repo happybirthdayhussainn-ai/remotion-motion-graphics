@@ -6,7 +6,7 @@ const RemotionRoot = () =>
   createElement(Composition, {
     id: 'KineticText',
     component: KineticText,
-    durationInFrames: 150,
+    durationInFrames: 798,
     fps: 30,
     width: 1080,
     height: 1920,
