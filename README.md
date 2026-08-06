@@ -9,10 +9,10 @@ npm install
 npm run preview
 ```
 
-Render the five-second MP4 with:
+Render the 26.6-second MP4 with:
 
 ```sh
 npm run render
 ```
 
-The `KineticText` composition runs at 30 fps for 150 frames. It reveals “People THINK that” one word at a time, with the accent word animated in blue at a larger size.
+The `KineticText` composition runs at 30 fps for 798 frames (26.6 seconds). Four scenes animate “TIME / NAHI HAI?”, “NAPKIN.AI”, “1 GHANTA / 2 MINUTE”, and “FOLLOW / for more” with spring motion, a drawn strikethrough, and blue accent typography.
